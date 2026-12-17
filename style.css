@@ -299,11 +299,11 @@ nav {
   opacity: 1;
   transform: translateX(0);
 }
-/* .menu--open .modal {
-    visibility: visible;
-    opacity: 1;
-    transform: translateX(0);
-} */
+.menu--open .modal {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
 
 .btn__menu--close {
   position: fixed;
@@ -1597,7 +1597,7 @@ MOBILE RESPONSIVENESS ↓
   .step__description,
   .steps__img--wrapper,
   .values__description,
-  .value__img,
+  .values__img,
   .testimonials__description,
   .testimonials__img {
     width: 100%;
